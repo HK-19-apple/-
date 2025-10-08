@@ -1,0 +1,5 @@
+{
+  "name": "NTU Friendly Time Finder",
+  "description": "A web application to display real-time information about expiring 'Friendly Time' products in convenience stores across the National Taiwan University campus.",
+  "requestFramePermissions": []
+}
